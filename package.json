@@ -1,0 +1,13 @@
+{
+  "name": "competitor-tracker",
+  "version": "1.0.0",
+  "description": "Tracks competitor pricing and product updates for B2C subscription companies",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "track": "node src/track.js",
+    "backfill": "node src/backfill.js",
+    "report": "node src/report.js",
+    "test": "node --test"
+  }
+}

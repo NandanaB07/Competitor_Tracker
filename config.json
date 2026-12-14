@@ -1,0 +1,26 @@
+{
+  "companies": [
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "color": "#1a9e4b",
+      "sources": [
+        { "id": "pricing", "label": "Pricing page", "url": "https://www.spotify.com/in-en/premium/", "parser": "spotifyPricing", "archive": true },
+        { "id": "app_store", "label": "Apple App Store", "url": "https://itunes.apple.com/lookup?id=324684580&country=in", "parser": "appStore" },
+        { "id": "google_play", "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.spotify.music&hl=en_IN&gl=IN", "parser": "googlePlay" },
+        { "id": "news", "label": "Newsroom", "url": "https://newsroom.spotify.com/feed/", "parser": "rssNews" }
+      ]
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "color": "#d6262f",
+      "sources": [
+        { "id": "pricing", "label": "Pricing page", "url": "https://help.netflix.com/en/node/24926/in", "parser": "netflixPricing", "archive": true },
+        { "id": "app_store", "label": "Apple App Store", "url": "https://itunes.apple.com/lookup?id=363590051&country=in", "parser": "appStore" },
+        { "id": "google_play", "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient&hl=en_IN&gl=IN", "parser": "googlePlay" },
+        { "id": "news", "label": "Newsroom", "url": "https://about.netflix.com/en/newsroom", "parser": "netflixNews" }
+      ]
+    }
+  ]
+}

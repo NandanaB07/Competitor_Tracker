@@ -1,0 +1,97 @@
+﻿detected_at,last_seen_old,company,kind,importance,entity,attribute,old_value,new_value,summary
+2026-12-10T14:22:58.000Z,2026-09-07T10:03:34.000Z,spotify,Offer,medium,Standard,intro_offer,₹139 for 2 months,₹99 for 3 months,Standard: intro offer ₹139 for 2 months → ₹99 for 3 months
+2026-12-10T14:22:58.000Z,2026-09-07T10:03:34.000Z,spotify,Price,medium,Standard,prepaid_1_year,799,1390,"Standard: 1-year prepaid price up 74%, ₹799 → ₹1,390"
+2026-09-07T10:03:34.000Z,2026-06-16T06:51:50.000Z,spotify,Offer,medium,Standard,intro_offer,₹99 for 3 months,₹139 for 2 months,Standard: intro offer ₹99 for 3 months → ₹139 for 2 months
+2026-09-07T10:03:34.000Z,2026-06-16T06:51:50.000Z,spotify,Price,medium,Standard,prepaid_1_year,1390,799,"Standard: 1-year prepaid price down 43%, ₹1,390 → ₹799"
+2026-06-16T06:51:50.000Z,2026-02-03T18:36:44.000Z,spotify,Plan,high,Lite,plan,listed,,Plan no longer listed: Lite (₹139/month)
+2026-06-16T06:51:50.000Z,2026-02-03T18:36:44.000Z,spotify,Price,high,Standard,monthly_price,199,139,"Standard: monthly price down 30%, ₹199 → ₹139"
+2026-06-16T06:51:50.000Z,2026-02-03T18:36:44.000Z,spotify,Offer,medium,Standard,intro_offer,₹199 for 2 months,₹99 for 3 months,Standard: intro offer ₹199 for 2 months → ₹99 for 3 months
+2026-06-16T06:51:50.000Z,2026-02-03T18:36:44.000Z,spotify,Price,medium,Standard,prepaid_1_year,1999,1390,"Standard: 1-year prepaid price down 30%, ₹1,999 → ₹1,390"
+2026-06-16T06:51:50.000Z,2026-02-03T18:36:44.000Z,spotify,Price,high,Student,monthly_price,99,69,"Student: monthly price down 30%, ₹99 → ₹69"
+2026-06-16T06:51:50.000Z,2026-02-03T18:36:44.000Z,spotify,Offer,medium,Student,intro_offer,₹99 for 2 months,₹69 for 2 months,Student: intro offer ₹99 for 2 months → ₹69 for 2 months
+2026-02-03T18:36:44.000Z,2025-12-02T05:59:51.000Z,spotify,Offer,medium,Standard,intro_offer,₹99 for 3 months,₹199 for 2 months,Standard: intro offer ₹99 for 3 months → ₹199 for 2 months
+2025-12-04T21:06:39.000Z,2025-04-27T07:55:01.000Z,netflix,Features,medium,Mobile,features,"Unlimited ad-free movies, TV shows, and mobile games | Watch on 1 phone or tablet at a time | Watch in 480p (SD) | Download on 1 phone or tablet at a time","Unlimited ad-free movies, TV shows, and games | Watch on 1 phone or tablet at a time | Watch in 480p (SD) | Download on 1 phone or tablet at a time","Mobile: added ""Unlimited ad-free movies, TV shows, and games""; removed ""Unlimited ad-free movies, TV shows, and mobile games"""
+2025-12-04T21:06:39.000Z,2025-04-27T07:55:01.000Z,netflix,Features,medium,Basic,features,"Unlimited ad-free movies, TV shows, and mobile games | Watch on 1 supported device at a time | Watch in 720p (HD) | Download on 1 supported device at a time","Unlimited ad-free movies, TV shows, and games | Watch on 1 supported device at a time | Watch in 720p (HD) | Download on 1 supported device at a time","Basic: added ""Unlimited ad-free movies, TV shows, and games""; removed ""Unlimited ad-free movies, TV shows, and mobile games"""
+2025-12-04T21:06:39.000Z,2025-04-27T07:55:01.000Z,netflix,Features,medium,Standard,features,"Unlimited ad-free movies, TV shows, and mobile games | Watch on 2 supported devices at a time | Watch in 1080p (Full HD) | Download on 2 supported devices at a time","Unlimited ad-free movies, TV shows, and games | Watch on 2 supported devices at a time | Watch in 1080p (Full HD) | Download on 2 supported devices at a time","Standard: added ""Unlimited ad-free movies, TV shows, and games""; removed ""Unlimited ad-free movies, TV shows, and mobile games"""
+2025-12-04T21:06:39.000Z,2025-04-27T07:55:01.000Z,netflix,Features,medium,Premium,features,"Unlimited ad-free movies, TV shows, and mobile games | Watch on 4 supported devices at a time | Watch in 4K (Ultra HD) + HDR | Download on 6 supported devices at a time | Netflix spatial audio","Unlimited ad-free movies, TV shows, and games | Watch on 4 supported devices at a time | Watch in 4K (Ultra HD) + HDR | Download on 6 supported devices at a time | Netflix spatial audio","Premium: added ""Unlimited ad-free movies, TV shows, and games""; removed ""Unlimited ad-free movies, TV shows, and mobile games"""
+2025-12-02T05:59:51.000Z,2025-09-23T05:29:40.000Z,spotify,Plan,high,Individual,plan,listed,,Plan no longer listed: Individual (₹139/month)
+2025-12-02T05:59:51.000Z,2025-09-23T05:29:40.000Z,spotify,Plan,high,Family,plan,listed,,Plan no longer listed: Family (₹229/month)
+2025-12-02T05:59:51.000Z,2025-09-23T05:29:40.000Z,spotify,Plan,high,Duo,plan,listed,,Plan no longer listed: Duo (₹179/month)
+2025-12-02T05:59:51.000Z,2025-09-23T05:29:40.000Z,spotify,Price,high,Student,monthly_price,69,99,"Student: monthly price up 43%, ₹69 → ₹99"
+2025-12-02T05:59:51.000Z,2025-09-23T05:29:40.000Z,spotify,Offer,medium,Student,intro_offer,₹69 for 2 months,₹99 for 2 months,Student: intro offer ₹69 for 2 months → ₹99 for 2 months
+2025-12-02T05:59:51.000Z,2025-09-23T05:29:40.000Z,spotify,Features,medium,Student,features,1 verified Premium account,1 verified Standard account | Download to listen offline | Very high audio quality (up to ~320kbps),"Student: added ""1 verified Standard account"", ""Download to listen offline"", ""Very high audio quality (up to ~320kbps)""; removed ""1 verified Premium account"""
+2025-12-02T05:59:51.000Z,2025-09-23T05:29:40.000Z,spotify,Plan,high,Lite,plan,,listed,New plan listed: Lite (₹139/month)
+2025-12-02T05:59:51.000Z,2025-09-23T05:29:40.000Z,spotify,Plan,high,Standard,plan,,listed,New plan listed: Standard (₹199/month)
+2025-12-02T05:59:51.000Z,2025-09-23T05:29:40.000Z,spotify,Plan,high,Platinum,plan,,listed,New plan listed: Platinum (₹299/month)
+2025-09-23T05:29:40.000Z,2025-08-04T17:34:09.000Z,spotify,Offer,medium,Individual,intro_offer,₹139 for 2 months,₹139 for 3 months,Individual: intro offer ₹139 for 2 months → ₹139 for 3 months
+2025-09-23T05:29:40.000Z,2025-08-04T17:34:09.000Z,spotify,Price,medium,Individual,prepaid_1_month,,149,Individual: 1-month prepaid price now listed at ₹149
+2025-09-23T05:29:40.000Z,2025-08-04T17:34:09.000Z,spotify,Price,medium,Individual,prepaid_3_month,,419,Individual: 3-month prepaid price now listed at ₹419
+2025-09-23T05:29:40.000Z,2025-08-04T17:34:09.000Z,spotify,Price,medium,Individual,prepaid_6_month,,829,Individual: 6-month prepaid price now listed at ₹829
+2025-09-23T05:29:40.000Z,2025-08-04T17:34:09.000Z,spotify,Price,medium,Individual,prepaid_1_year,,1390,"Individual: 1-year prepaid price now listed at ₹1,390"
+2025-09-23T05:29:40.000Z,2025-08-04T17:34:09.000Z,spotify,Price,medium,Family,prepaid_1_month,,249,Family: 1-month prepaid price now listed at ₹249
+2025-09-23T05:29:40.000Z,2025-08-04T17:34:09.000Z,spotify,Price,medium,Duo,prepaid_1_month,,189,Duo: 1-month prepaid price now listed at ₹189
+2025-09-23T05:29:40.000Z,2025-08-04T17:34:09.000Z,spotify,Price,medium,Duo,prepaid_3_month,,539,Duo: 3-month prepaid price now listed at ₹539
+2025-09-23T05:29:40.000Z,2025-08-04T17:34:09.000Z,spotify,Price,medium,Duo,prepaid_6_month,,1079,"Duo: 6-month prepaid price now listed at ₹1,079"
+2025-09-23T05:29:40.000Z,2025-08-04T17:34:09.000Z,spotify,Price,medium,Duo,prepaid_1_year,,2149,"Duo: 1-year prepaid price now listed at ₹2,149"
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,high,Individual,monthly_price,119,139,"Individual: monthly price up 17%, ₹119 → ₹139"
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Offer,medium,Individual,intro_offer,₹119 for 2 months,₹139 for 2 months,Individual: intro offer ₹119 for 2 months → ₹139 for 2 months
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,medium,Individual,prepaid_1_year,1189,,"Individual: 1-year prepaid price (₹1,189) no longer listed"
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,medium,Individual,prepaid_6_month,719,,Individual: 6-month prepaid price (₹719) no longer listed
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,medium,Individual,prepaid_3_month,389,,Individual: 3-month prepaid price (₹389) no longer listed
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,medium,Individual,prepaid_1_month,129,,Individual: 1-month prepaid price (₹129) no longer listed
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,high,Family,monthly_price,179,229,"Family: monthly price up 28%, ₹179 → ₹229"
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Offer,medium,Family,intro_offer,₹179 for 2 months,₹229 for 2 months,Family: intro offer ₹179 for 2 months → ₹229 for 2 months
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,medium,Family,prepaid_1_month,199,,Family: 1-month prepaid price (₹199) no longer listed
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,high,Duo,monthly_price,149,179,"Duo: monthly price up 20%, ₹149 → ₹179"
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Offer,medium,Duo,intro_offer,₹149 for 2 months,₹179 for 2 months,Duo: intro offer ₹149 for 2 months → ₹179 for 2 months
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,medium,Duo,prepaid_1_year,1799,,"Duo: 1-year prepaid price (₹1,799) no longer listed"
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,medium,Duo,prepaid_6_month,899,,Duo: 6-month prepaid price (₹899) no longer listed
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,medium,Duo,prepaid_3_month,499,,Duo: 3-month prepaid price (₹499) no longer listed
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,medium,Duo,prepaid_1_month,165,,Duo: 1-month prepaid price (₹165) no longer listed
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Price,high,Student,monthly_price,59,69,"Student: monthly price up 17%, ₹59 → ₹69"
+2025-08-04T17:34:09.000Z,2025-07-10T02:19:46.000Z,spotify,Offer,medium,Student,intro_offer,₹59 for 2 months,₹69 for 2 months,Student: intro offer ₹59 for 2 months → ₹69 for 2 months
+2025-07-10T02:19:46.000Z,2025-01-16T07:05:27.000Z,spotify,Plan,high,Mini,plan,listed,,Plan no longer listed: Mini
+2025-04-27T07:55:01.000Z,2024-01-24T20:58:27.000Z,netflix,Features,medium,Mobile,features,"Unlimited ad-free movies, TV shows, and mobile games | Watch on 1 phone or tablet at a time | Download on 1 phone or tablet at a time","Unlimited ad-free movies, TV shows, and mobile games | Watch on 1 phone or tablet at a time | Watch in 480p (SD) | Download on 1 phone or tablet at a time","Mobile: added ""Watch in 480p (SD)"""
+2025-04-27T07:55:01.000Z,2024-01-24T20:58:27.000Z,netflix,Features,medium,Basic,features,"Unlimited ad-free movies, TV shows, and mobile games | Watch on 1 supported device at a time | Watch in HD | Download on 1 supported device at a time","Unlimited ad-free movies, TV shows, and mobile games | Watch on 1 supported device at a time | Watch in 720p (HD) | Download on 1 supported device at a time","Basic: added ""Watch in 720p (HD)""; removed ""Watch in HD"""
+2025-04-27T07:55:01.000Z,2024-01-24T20:58:27.000Z,netflix,Features,medium,Standard,features,"Unlimited ad-free movies, TV shows, and mobile games | Watch on 2 supported devices at a time | Watch in Full HD | Download on 2 supported devices at a time","Unlimited ad-free movies, TV shows, and mobile games | Watch on 2 supported devices at a time | Watch in 1080p (Full HD) | Download on 2 supported devices at a time","Standard: added ""Watch in 1080p (Full HD)""; removed ""Watch in Full HD"""
+2025-04-27T07:55:01.000Z,2024-01-24T20:58:27.000Z,netflix,Features,medium,Premium,features,"Unlimited ad-free movies, TV shows, and mobile games | Watch on 4 supported devices at a time | Watch in Ultra HD | Download on 6 supported devices at a time | Netflix spatial audio","Unlimited ad-free movies, TV shows, and mobile games | Watch on 4 supported devices at a time | Watch in 4K (Ultra HD) + HDR | Download on 6 supported devices at a time | Netflix spatial audio","Premium: added ""Watch in 4K (Ultra HD) + HDR""; removed ""Watch in Ultra HD"""
+2025-01-16T07:05:27.000Z,2024-07-06T10:06:44.000Z,spotify,Price,medium,Mini,one_time_price,₹7 for 1 day,₹29 for 1 week,Mini: one-time price ₹7 for 1 day → ₹29 for 1 week
+2025-01-16T07:05:27.000Z,2024-07-06T10:06:44.000Z,spotify,Price,medium,Individual,prepaid_1_year,,1189,"Individual: 1-year prepaid price now listed at ₹1,189"
+2025-01-16T07:05:27.000Z,2024-07-06T10:06:44.000Z,spotify,Price,medium,Individual,prepaid_6_month,,719,Individual: 6-month prepaid price now listed at ₹719
+2025-01-16T07:05:27.000Z,2024-07-06T10:06:44.000Z,spotify,Price,medium,Individual,prepaid_3_month,,389,Individual: 3-month prepaid price now listed at ₹389
+2025-01-16T07:05:27.000Z,2024-07-06T10:06:44.000Z,spotify,Price,medium,Individual,prepaid_1_month,,129,Individual: 1-month prepaid price now listed at ₹129
+2025-01-16T07:05:27.000Z,2024-07-06T10:06:44.000Z,spotify,Price,medium,Family,prepaid_1_month,,199,Family: 1-month prepaid price now listed at ₹199
+2025-01-16T07:05:27.000Z,2024-07-06T10:06:44.000Z,spotify,Price,medium,Duo,prepaid_1_year,,1799,"Duo: 1-year prepaid price now listed at ₹1,799"
+2025-01-16T07:05:27.000Z,2024-07-06T10:06:44.000Z,spotify,Price,medium,Duo,prepaid_6_month,,899,Duo: 6-month prepaid price now listed at ₹899
+2025-01-16T07:05:27.000Z,2024-07-06T10:06:44.000Z,spotify,Price,medium,Duo,prepaid_3_month,,499,Duo: 3-month prepaid price now listed at ₹499
+2025-01-16T07:05:27.000Z,2024-07-06T10:06:44.000Z,spotify,Price,medium,Duo,prepaid_1_month,,165,Duo: 1-month prepaid price now listed at ₹165
+2024-07-06T10:06:44.000Z,2024-01-23T18:36:54.000Z,spotify,Offer,medium,Individual,intro_offer,Free for 1 month,₹119 for 2 months,Individual: intro offer Free for 1 month → ₹119 for 2 months
+2024-07-06T10:06:44.000Z,2024-01-23T18:36:54.000Z,spotify,Offer,medium,Student,intro_offer,Free for 1 month,₹59 for 2 months,Student: intro offer Free for 1 month → ₹59 for 2 months
+2024-07-06T10:06:44.000Z,2024-01-23T18:36:54.000Z,spotify,Offer,medium,Duo,intro_offer,None,₹149 for 2 months,Duo: intro offer None → ₹149 for 2 months
+2024-07-06T10:06:44.000Z,2024-01-23T18:36:54.000Z,spotify,Offer,medium,Family,intro_offer,None,₹179 for 2 months,Family: intro offer None → ₹179 for 2 months
+2024-07-06T10:06:44.000Z,2024-01-23T18:36:54.000Z,spotify,Features,medium,Family,features,Up to 6 Premium accounts | Block explicit music,Up to 6 Premium accounts | Control content marked as explicit,"Family: added ""Control content marked as explicit""; removed ""Block explicit music"""
+2024-01-23T18:36:54.000Z,2023-07-25T07:33:43.000Z,spotify,Plan,medium,Student,plan,,listed,"New plan listed: Student (₹59/month) - page was redesigned too, so this may not be a real change"
+2022-07-13T16:24:26.000Z,2022-01-01T15:28:02.000Z,spotify,Price,medium,Mini,one_time_price,One-time plans from ₹7,From ₹7/day,Mini: one-time price One-time plans from ₹7 → From ₹7/day
+2022-07-13T16:24:26.000Z,2022-01-01T15:28:02.000Z,spotify,Price,medium,Individual,one_time_price,One-time plans from ₹129,,Individual: one-time price One-time plans from ₹129 → not listed
+2022-07-13T16:24:26.000Z,2022-01-01T15:28:02.000Z,spotify,Price,high,Individual,monthly_price,,119,Individual: monthly price now listed at ₹119
+2022-07-13T16:24:26.000Z,2022-01-01T15:28:02.000Z,spotify,Offer,medium,Individual,intro_offer,,1 month free,Individual: intro offer not listed → 1 month free
+2022-07-13T16:24:26.000Z,2022-01-01T15:28:02.000Z,spotify,Price,medium,Duo,one_time_price,One-time plans from ₹165,,Duo: one-time price One-time plans from ₹165 → not listed
+2022-07-13T16:24:26.000Z,2022-01-01T15:28:02.000Z,spotify,Price,high,Duo,monthly_price,,149,Duo: monthly price now listed at ₹149
+2022-07-13T16:24:26.000Z,2022-01-01T15:28:02.000Z,spotify,Offer,medium,Duo,intro_offer,,1 month free,Duo: intro offer not listed → 1 month free
+2022-07-13T16:24:26.000Z,2022-01-01T15:28:02.000Z,spotify,Price,medium,Family,one_time_price,One-time plans from ₹199,,Family: one-time price One-time plans from ₹199 → not listed
+2022-07-13T16:24:26.000Z,2022-01-01T15:28:02.000Z,spotify,Price,high,Family,monthly_price,,179,Family: monthly price now listed at ₹179
+2022-07-13T16:24:26.000Z,2022-01-01T15:28:02.000Z,spotify,Offer,medium,Family,intro_offer,,1 month free,Family: intro offer not listed → 1 month free
+2021-12-14T17:40:49.000Z,2021-01-25T14:45:27.000Z,netflix,Price,high,Mobile,monthly_price,199,149,"Mobile: monthly price down 25%, ₹199 → ₹149"
+2021-12-14T17:40:49.000Z,2021-01-25T14:45:27.000Z,netflix,Price,high,Basic,monthly_price,499,199,"Basic: monthly price down 60%, ₹499 → ₹199"
+2021-12-14T17:40:49.000Z,2021-01-25T14:45:27.000Z,netflix,Price,high,Standard,monthly_price,649,499,"Standard: monthly price down 23%, ₹649 → ₹499"
+2021-12-14T17:40:49.000Z,2021-01-25T14:45:27.000Z,netflix,Price,high,Premium,monthly_price,799,649,"Premium: monthly price down 19%, ₹799 → ₹649"
+2021-07-17T06:49:21.000Z,2021-02-24T12:08:29.000Z,spotify,Price,medium,Mini,one_time_price,From ₹7/day,One-time plans from ₹7,Mini: one-time price From ₹7/day → One-time plans from ₹7
+2021-07-17T06:49:21.000Z,2021-02-24T12:08:29.000Z,spotify,Price,high,Individual,monthly_price,119,,Individual: monthly price (₹119) no longer listed
+2021-07-17T06:49:21.000Z,2021-02-24T12:08:29.000Z,spotify,Offer,medium,Individual,intro_offer,1 month free with subscription,,Individual: intro offer 1 month free with subscription → not listed
+2021-07-17T06:49:21.000Z,2021-02-24T12:08:29.000Z,spotify,Price,medium,Individual,one_time_price,,One-time plans from ₹129,Individual: one-time price not listed → One-time plans from ₹129
+2021-07-17T06:49:21.000Z,2021-02-24T12:08:29.000Z,spotify,Price,high,Duo,monthly_price,149,,Duo: monthly price (₹149) no longer listed
+2021-07-17T06:49:21.000Z,2021-02-24T12:08:29.000Z,spotify,Offer,medium,Duo,intro_offer,1 month free with subscription,,Duo: intro offer 1 month free with subscription → not listed
+2021-07-17T06:49:21.000Z,2021-02-24T12:08:29.000Z,spotify,Price,medium,Duo,one_time_price,,One-time plans from ₹165,Duo: one-time price not listed → One-time plans from ₹165
+2021-07-17T06:49:21.000Z,2021-02-24T12:08:29.000Z,spotify,Price,high,Family,monthly_price,179,,Family: monthly price (₹179) no longer listed
+2021-07-17T06:49:21.000Z,2021-02-24T12:08:29.000Z,spotify,Offer,medium,Family,intro_offer,1 month free with subscription,,Family: intro offer 1 month free with subscription → not listed
+2021-07-17T06:49:21.000Z,2021-02-24T12:08:29.000Z,spotify,Price,medium,Family,one_time_price,,One-time plans from ₹199,Family: one-time price not listed → One-time plans from ₹199
